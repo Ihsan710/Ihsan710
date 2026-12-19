@@ -98,9 +98,7 @@
     <rect x="48" y="156" width="560" height="1" fill="url(#ruleAccent)"/>
 
     <!-- Clean metadata row -->
-    <text x="48" y="182" class="meta">Kochi, Kerala</text>
-    <text x="158" y="182" class="meta" fill="#30363d">·</text>
-    <text x="174" y="182" class="meta">TypeScript · Angular · Python · Node.js</text>
+    <text x="48" y="182" class="meta">Kochi, Kerala <tspan fill="#30363d"> · </tspan> TypeScript · Angular · Python · Node.js</text>
 
     <!-- Outer frame border -->
     <rect x="0.5" y="0.5" width="899" height="209" rx="11.5" fill="none" stroke="#30363d" stroke-width="1"/>
