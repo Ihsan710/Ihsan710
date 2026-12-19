@@ -7,7 +7,7 @@
 <p>
   <a href="https://www.linkedin.com/in/ihsan-muhammad-759162352/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&labelColor=0d1117" alt="LinkedIn" /></a>&nbsp;
   <a href="https://www.instagram.com/ihsnmuhd"><img src="https://img.shields.io/badge/Instagram-161b22?style=flat-square&logo=instagram&logoColor=58a6ff&labelColor=0d1117" alt="Instagram" /></a>&nbsp;
-  <a href="mailto:ihsanmuhammedin@gmail.com"><img src="https://img.shields.io/badge/Email-ihsanmuhammedin%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=58a6ff&labelColor=0d1117" alt="Email" /></a>&nbsp;
+  <a href="mailto:ihsanmuhammedin@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=58a6ff&labelColor=0d1117" alt="Email" /></a>&nbsp;
   <img src="https://img.shields.io/github/followers/Ihsan710?label=Followers&style=flat-square&color=161b22&labelColor=0d1117" alt="Followers" />&nbsp;
   <img src="https://img.shields.io/github/stars/Ihsan710?affiliations=OWNER&label=Stars&style=flat-square&color=161b22&labelColor=0d1117" alt="Stars" />&nbsp;
   <img src="https://komarev.com/ghpvc/?username=Ihsan710&label=Views&color=161b22&labelColor=0d1117&style=flat-square" alt="Profile Views" />
