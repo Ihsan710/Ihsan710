@@ -1,0 +1,26 @@
+<svg width="900" height="80" viewBox="0 0 900 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58f5ff"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff6ec7"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6ec7" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#58f5ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,45 Q225,10 450,45 T900,45 L900,80 L0,80 Z;
+              M0,45 Q225,75 450,45 T900,45 L900,80 L0,80 Z;
+              M0,45 Q225,10 450,45 T900,45 L900,80 L0,80 Z"/>
+  </path>
+  <path fill="url(#waveGrad)">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M0,55 Q225,25 450,55 T900,55 L900,80 L0,80 Z;
+              M0,55 Q225,78 450,55 T900,55 L900,80 L0,80 Z;
+              M0,55 Q225,25 450,55 T900,55 L900,80 L0,80 Z"/>
+  </path>
+</svg>
