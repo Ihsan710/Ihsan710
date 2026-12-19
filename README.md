@@ -36,6 +36,20 @@ Computer Science and Business Systems undergraduate at **Rajagiri School of Engi
 
 <img src="./assets/workflow.svg" alt="System Architecture Pipeline" width="100%" />
 
+### Live System Demos
+
+<p>
+  <a href="https://github.com/Ihsan710/REBUILD-MINI-PROJECT"><img src="./assets/demo-rebuild.svg" alt="ReBuild Live Computer Vision Pipeline Demo" width="100%" /></a>
+</p>
+<p>
+  <a href="https://github.com/Ihsan710/architect-x"><img src="./assets/demo-architectx.svg" alt="ARCHITECT-X Live Cloud Topology Synthesis Demo" width="100%" /></a>
+</p>
+<p>
+  <a href="https://github.com/Ihsan710/canteen-hub"><img src="./assets/demo-canteenhub.svg" alt="Canteen Hub Live Order and QR Verification Demo" width="100%" /></a>
+</p>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
 ### Featured Projects
 
 <table>
