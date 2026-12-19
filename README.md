@@ -52,29 +52,31 @@ fun_fact: "If gravity works in the browser, I'll probably try reversing it."
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/flow-ai">🤖 flow-ai</a></h3>
-      <p>AI-powered experimentation and automation workflow project built with TypeScript.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/AI-ff6ec7?style=flat-square" />
+      <h3><a href="https://github.com/Ihsan710/flow-ai">🤖 FLOW.AI</a></h3>
+      <p>A study orchestration engine powered by Google Gemini 2.5 that transforms raw curriculum inputs into a structured study trajectory with a sleek monochrome UI.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/React%20%7C%20Vite%20%7C%20Express-111827?style=flat-square" />
+      <img src="https://img.shields.io/badge/Gemini_2.5-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Ihsan710/madrasa-mangement-system">🏫 Madrasa Management System</a></h3>
-      <p>Full-stack management platform designed for organizing student records, administration, and day-to-day workflows.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <p>Full-stack TypeScript platform with dedicated backend &amp; frontend services, Docker setup, documentation, and CI workflows for organizing day-to-day administration. ⭐ 1</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/Full_Stack-27c93f?style=flat-square&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/canteen-hub">🍔 canteen-hub</a></h3>
-      <p>Web application for streamlining campus canteen discovery, ordering, or management flows.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <h3><a href="https://github.com/Ihsan710/canteen-hub">🍔 Canteen Hub</a></h3>
+      <p>Full-stack canteen management system with a glassmorphism UI, unified role-based Admin/Student portal, smart dietary filtering, and complaint resolution.</p>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <img src="https://img.shields.io/badge/Full_Stack-27c93f?style=flat-square&logoColor=white" />
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Ihsan710/Nest-Angular">🧩 Nest-Angular</a></h3>
-      <p>Full-stack playground combining Angular on the frontend with NestJS concepts and structured web UIs.</p>
+      <p>Multi-day frontend learning playground and structured HTML UI exercises built step-by-step.</p>
       <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
     </td>
   </tr>
 </table>
@@ -87,11 +89,15 @@ fun_fact: "If gravity works in the browser, I'll probably try reversing it."
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
@@ -138,10 +144,10 @@ and replace YOUR_VERCEL_URL:
 <a href="https://github.com/Ihsan710">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=58f5ff" alt="GitHub" />
 </a>
-<!-- Uncomment and replace with your real links whenever you're ready!
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+<a href="https://www.linkedin.com/in/ihsan-muhammad-759162352/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<!-- Uncomment and replace with your real links whenever you're ready!
 <a href="https://x.com/YOUR-HANDLE">
   <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
