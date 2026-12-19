@@ -1,166 +1,149 @@
 <div align="center">
 
-<!-- Custom Animated Pixel-Arcade Banner -->
-<img src="./assets/banner.svg" alt="Ihsan Muhammed Banner" width="100%" />
+<img src="./assets/banner.svg" alt="Ihsan Muhammed" width="100%" />
 
 <br/>
 
-<!-- Animated Typing Header -->
-<a href="https://github.com/Ihsan710">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58F5FF&center=true&vCenter=true&multiline=false&width=640&height=45&lines=Hey+there!+I'm+Ihsan+Muhammed+%F0%9F%91%8B;B.Tech+CSBS+Student+%40+RSET;Building+3D+Web+%26+AI+Experiments;Turning+weird+ideas+into+working+code+%E2%9C%A8" alt="Typing SVG" />
-</a>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ihsan710&label=Profile%20Views&color=a855f7&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Ihsan710?label=Followers&style=for-the-badge&color=58f5ff&labelColor=0d1117" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/Ihsan710?affiliations=OWNER&style=for-the-badge&color=ff6ec7&labelColor=0d1117" alt="GitHub Stars" />
+<p>
+  <a href="https://www.linkedin.com/in/ihsan-muhammad-759162352/">
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ihsanmuhammedin@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ihsanmuhammedin%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=58a6ff&labelColor=0d1117" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/github/followers/Ihsan710?label=Followers&style=flat-square&color=161b22&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Ihsan710?affiliations=OWNER&label=Stars&style=flat-square&color=161b22&labelColor=0d1117" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=Ihsan710&label=Views&color=161b22&labelColor=0d1117&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
 
----
+### About
 
-### 🕹️ Player Profile
-
-```yaml
-name: "Ihsan Muhammed"
-handle: "@Ihsan710"
-education: "B.Tech in Computer Science & Business Systems (CSBS) @ RSET"
-vibe: "Playful • Experimental • Ships Fast"
-currently_exploring: ["3D Web Experiences", "AI Workflows", "Full-Stack Apps", "Cloud Architecture"]
-fun_fact: "If gravity works in the browser, I'll probably try reversing it."
-```
+Computer Science and Business Systems undergraduate at **Rajagiri School of Engineering & Technology (RSET)** (`2024–2028`, Kochi, Kerala) with frontend internship experience and hands-on full-stack project work. I build web applications, AI-enabled tools, and computer vision pipelines using **Angular**, **TypeScript**, **Python**, **Node.js**, and **REST APIs** — with interests spanning software engineering, artificial intelligence, and business analytics.
 
 ---
 
-### 🚀 Featured Builds
+### Experience
+
+**Frontend Developer Intern** — NeST Digital  
+`April 2026` · `Kochi, Kerala`
+- Completed a one-month internship focused on frontend application development using Angular.
+- Applied Angular, TypeScript, HTML, and CSS across day-to-day frontend engineering tasks.
+
+---
+
+### Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/zero-gravity-chamber">🌌 Zero-Gravity Chamber</a></h3>
-      <p>Interactive 3D web experience where you control physics — reverse gravity with one click, flip the camera into a starfield, trigger procedural sci-fi audio &amp; Matrix-style time control.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/3D_Web-58f5ff?style=flat-square&logoColor=black" />
+      <h4><a href="https://github.com/Ihsan710/REBUILD-MINI-PROJECT">ReBuild</a></h4>
+      <p>Construction-waste intelligence platform combining computer vision, circular marketplace workflows, and carbon accounting. Integrated an Angular frontend, Node.js REST API, FastAPI inference service, and MySQL database — achieving <strong>99.70% validation accuracy</strong> with a ResNet-34 classifier (7 categories, 1,490 images).</p>
+      <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=8b949e" alt="Python" />
+      <img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=8b949e" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=8b949e" alt="Angular" />
+      <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=8b949e" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=8b949e" alt="MySQL" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/architect-x">🛰️ ARCHITECT-X</a></h3>
-      <p>A deep-space visual cloud topology generator that translates high-level project concepts into actionable, scale-appropriate cloud architectures using automated heuristics.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Cloud_Design-a855f7?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/flow-ai">🤖 FLOW.AI</a></h3>
-      <p>A study orchestration engine powered by Google Gemini 2.5 that transforms raw curriculum inputs into a structured study trajectory with a sleek monochrome UI.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/React%20%7C%20Vite%20%7C%20Express-111827?style=flat-square" />
-      <img src="https://img.shields.io/badge/Gemini_2.5-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/madrasa-mangement-system">🏫 Madrasa Management System</a></h3>
-      <p>Full-stack TypeScript platform with dedicated backend &amp; frontend services, Docker setup, documentation, and CI workflows for organizing day-to-day administration. ⭐ 1</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Full_Stack-27c93f?style=flat-square&logoColor=white" />
+      <h4><a href="https://github.com/Ihsan710/architect-x">ARCHITECT-X</a></h4>
+      <p>AI-assisted cloud topology generator that converts natural-language requirements into actionable architecture recommendations. Integrates Gemini 2.0 Flash and Mermaid.js for interactive, editable system-architecture diagrams with AI ideation and PNG export.</p>
+      <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=8b949e" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=8b949e" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=8b949e" alt="Gemini API" />
+      <img src="https://img.shields.io/badge/Mermaid.js-161b22?style=flat-square&logo=mermaid&logoColor=8b949e" alt="Mermaid.js" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/canteen-hub">🍔 Canteen Hub</a></h3>
-      <p>Full-stack canteen management system with a glassmorphism UI, unified role-based Admin/Student portal, smart dietary filtering, and complaint resolution.</p>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/Full_Stack-27c93f?style=flat-square&logoColor=white" />
+      <h4><a href="https://github.com/Ihsan710/canteen-hub">Canteen Hub</a></h4>
+      <p>Full-stack canteen management system with role-based Admin and Student portals, menu management, live order tracking, dietary filters, stock indicators, QR/token-based ordering, and complaint resolution — backed by Express, MongoDB, JWT, and Bcrypt.</p>
+      <img src="https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=8b949e" alt="Angular" />
+      <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=8b949e" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=8b949e" alt="Express" />
+      <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=8b949e" alt="MongoDB" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ihsan710/Nest-Angular">🧩 Nest-Angular</a></h3>
-      <p>Multi-day frontend learning playground and structured HTML UI exercises built step-by-step.</p>
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+      <h4><a href="https://github.com/Ihsan710/madrasa-mangement-system">Madrasa Management System</a></h4>
+      <p>Full-stack TypeScript management platform with dedicated backend and frontend services, Docker configuration, engineering documentation, and CI workflows. <sub>&#9733; 1</sub></p>
+      <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=8b949e" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=8b949e" alt="Docker" />
+      <img src="https://img.shields.io/badge/Full_Stack-161b22?style=flat-square&logoColor=8b949e" alt="Full Stack" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Ihsan710/flow-ai">FLOW.AI</a></h4>
+      <p>Study orchestration engine powered by Google Gemini 2.5 that transforms raw curriculum inputs into structured study trajectories inside a high-contrast monochrome interface.</p>
+      <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=8b949e" alt="React" />
+      <img src="https://img.shields.io/badge/Vite-161b22?style=flat-square&logo=vite&logoColor=8b949e" alt="Vite" />
+      <img src="https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=8b949e" alt="Express" />
+      <img src="https://img.shields.io/badge/Gemini_2.5-161b22?style=flat-square&logo=googlegemini&logoColor=8b949e" alt="Gemini 2.5" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Ihsan710/zero-gravity-chamber">Zero-Gravity Chamber</a></h4>
+      <p>Interactive 3D web physics experience featuring real-time gravity reversal, cinematic camera flips, procedural audio, and browser-based time control.</p>
+      <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=8b949e" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/3D_Web-161b22?style=flat-square&logoColor=8b949e" alt="3D Web" />
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Tech Loadout
+### Technical Skills
 
-<div align="center">
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=8b949e) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=8b949e) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=8b949e) ![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=8b949e) ![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=8b949e) ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=8b949e) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=8b949e) |
+| **Frameworks & UI** | ![Angular](https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=8b949e) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=8b949e) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=8b949e) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=8b949e) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=8b949e) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=8b949e) ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=8b949e) |
+| **AI & Data** | ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=8b949e) ![Gemini API](https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=8b949e) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=8b949e) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=8b949e) |
+| **Tools & Design** | ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=8b949e) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=8b949e) ![Mermaid.js](https://img.shields.io/badge/Mermaid.js-161b22?style=flat-square&logo=mermaid&logoColor=8b949e) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=8b949e) |
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+*Concepts: REST APIs, JWT Authentication, Role-Based Access Control, Computer Vision, System Design, Technical Documentation*
 
 ---
 
-### 🐍 Contribution Snake
+### Certifications
+
+| Credential | Issuer | Date |
+| :--- | :--- | :--- |
+| Introduction to Gemini Enterprise | Google Developer Experts | September 2026 |
+| AI Boost Bites: Your Personal Feedback Agent | Google Developer Experts | April 2026 |
+| MATLAB Onramp | MathWorks | September 2026 |
+| Optimization Onramp | MathWorks | September 2026 |
+
+---
+
+### Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ihsan710/Ihsan710/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ihsan710/Ihsan710/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Ihsan710/Ihsan710/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="GitHub contribution grid snake" src="https://raw.githubusercontent.com/Ihsan710/Ihsan710/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
 ---
 
-### 📈 Activity Pulse
+### Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ihsan710&bg_color=0d1117&color=58f5ff&line=a855f7&point=ff6ec7&area=true&hide_border=true" width="100%" alt="Ihsan's GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ihsan710&bg_color=0d1117&color=8b949e&line=58a6ff&point=e6edf3&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="Ihsan Muhammed contribution activity graph" />
 </div>
-
-<!--
-🎵 OPTIONAL SPOTIFY NOW-PLAYING WIDGET
-Want a live Spotify widget? Deploy https://github.com/kittinan/spotify-github-profile or
-https://github.com/novatorem/novatorem (free on Vercel, takes ~2 mins), then uncomment below
-and replace YOUR_VERCEL_URL:
-
-<div align="center">
-  <a href="https://open.spotify.com/">
-    <img src="https://YOUR_VERCEL_URL.vercel.app/api/spotify" alt="Spotify Now Playing" />
-  </a>
-</div>
--->
 
 ---
 
-### 📬 Connect With Me
-
 <div align="center">
 
-<a href="https://github.com/Ihsan710">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=58f5ff" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/ihsan-muhammad-759162352/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<!-- Uncomment and replace with your real links whenever you're ready!
-<a href="https://x.com/YOUR-HANDLE">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-</a>
-<a href="https://www.instagram.com/YOUR-HANDLE">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="mailto:YOUR-EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
--->
+<p>
+  <a href="https://github.com/Ihsan710">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ihsan-muhammad-759162352/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:ihsanmuhammedin@gmail.com">ihsanmuhammedin@gmail.com</a>
+</p>
 
-<br/><br/>
-
-<img src="./assets/footer.svg" alt="Animated Wave Footer" width="100%" />
+<img src="./assets/footer.svg" alt="" width="100%" />
 
 </div>
